@@ -80,13 +80,13 @@ export default function HeroSection() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <Image
-            src="https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=1920"
+            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&auto=format&fit=crop"
             alt="Fish pond aerial view"
             fill
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-[#1e1e6e]/70" />
+          <div className="absolute inset-0 bg-[#1e1e6e]/80" />
         </div>
 
         {/* Content */}
@@ -215,7 +215,7 @@ export default function HeroSection() {
             >
               <div className="rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="https://images.pexels.com/photos/2131828/pexels-photo-2131828.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&auto=format&fit=crop"
                   alt="Fish farming pond"
                   width={600}
                   height={450}
@@ -315,28 +315,28 @@ export default function HeroSection() {
             <div className="order-2 lg:order-1">
               <div className="grid grid-cols-2 gap-4">
                 <Image
-                  src="https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  src="https://images.unsplash.com/photo-1585664811087-47f65abbad64?w=400&auto=format&fit=crop"
                   alt="Fish pond construction"
                   width={280}
                   height={350}
                   className="rounded-2xl object-cover w-full h-64"
                 />
                 <Image
-                  src="https://images.pexels.com/photos/3696395/pexels-photo-3696395.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=400&auto=format&fit=crop"
                   alt="Greenhouse farming"
                   width={280}
                   height={350}
                   className="rounded-2xl object-cover w-full h-64 mt-8"
                 />
                 <Image
-                  src="https://images.pexels.com/photos/2131828/pexels-photo-2131828.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&auto=format&fit=crop"
                   alt="Fish harvesting"
                   width={280}
                   height={350}
                   className="rounded-2xl object-cover w-full h-64 -mt-8"
                 />
                 <Image
-                  src="https://images.pexels.com/photos/7728082/pexels-photo-7728082.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?w=400&auto=format&fit=crop"
                   alt="Irrigation system"
                   width={280}
                   height={350}

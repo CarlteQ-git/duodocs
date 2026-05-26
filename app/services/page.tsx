@@ -36,7 +36,7 @@ const allServices = [
       "Water inlet/outlet systems",
       "Drainage system installation",
     ],
-    image: "https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1585664811087-47f65abbad64?w=800&auto=format&fit=crop",
   },
   {
     id: "greenhouse",
@@ -52,7 +52,7 @@ const allServices = [
       "UV-resistant covering",
       "Custom sizes available",
     ],
-    image: "https://images.pexels.com/photos/3696395/pexels-photo-3696395.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&auto=format&fit=crop",
   },
   {
     id: "drip-line",
@@ -68,7 +68,7 @@ const allServices = [
       "Fertigation capability",
       "Maintenance support",
     ],
-    image: "https://images.pexels.com/photos/7728082/pexels-photo-7728082.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?w=800&auto=format&fit=crop",
   },
   {
     id: "plumbing",
@@ -84,7 +84,7 @@ const allServices = [
       "Pipe fitting & repairs",
       "Water storage tanks",
     ],
-    image: "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1565043666747-69f6646db940?w=800&auto=format&fit=crop",
   },
   {
     id: "fingerlings",
@@ -100,7 +100,7 @@ const allServices = [
       "Finisher feeds",
       "Fish supplements",
     ],
-    image: "https://images.pexels.com/photos/2131828/pexels-photo-2131828.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&auto=format&fit=crop",
   },
   {
     id: "training",
@@ -116,7 +116,7 @@ const allServices = [
       "Disease prevention",
       "Business management",
     ],
-    image: "https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&auto=format&fit=crop",
   },
   {
     id: "consultancy",
@@ -132,7 +132,7 @@ const allServices = [
       "Farm expansion",
       "Profitability analysis",
     ],
-    image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop",
   },
   {
     id: "equipment",
@@ -148,7 +148,7 @@ const allServices = [
       "Industrial basins",
       "Hatchery systems",
     ],
-    image: "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=800&auto=format&fit=crop",
   },
   {
     id: "market-linkage",
@@ -164,7 +164,7 @@ const allServices = [
       "Export opportunities",
       "Contract farming",
     ],
-    image: "https://images.pexels.com/photos/3731256/pexels-photo-3731256.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop",
   },
 ];
 
@@ -181,7 +181,7 @@ export default function ServicesPage() {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=1920"
+            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&auto=format&fit=crop"
             alt="Fish pond"
             fill
             className="object-cover"

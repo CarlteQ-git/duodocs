@@ -28,8 +28,7 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const isHome = pathname === "/";
-  const showWhiteBg = scrolled || !isHome;
+  const showWhiteBg = true; // Always white background as requested
 
   return (
     <header

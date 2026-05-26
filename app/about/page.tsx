@@ -49,7 +49,7 @@ export default function AboutPage() {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.pexels.com/photos/2131828/pexels-photo-2131828.jpeg?auto=compress&cs=tinysrgb&w=1920"
+            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&auto=format&fit=crop"
             alt="Fish farming"
             fill
             className="object-cover"
@@ -133,7 +133,7 @@ export default function AboutPage() {
             >
               <div className="rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  src="https://images.unsplash.com/photo-1585664811087-47f65abbad64?w=800&auto=format&fit=crop"
                   alt="Timwa Fisheries founder"
                   width={600}
                   height={450}
